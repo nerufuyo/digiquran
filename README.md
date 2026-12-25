@@ -1,14 +1,23 @@
+<img src=".github/banner.jpg" alt="DigiQuran: a Qibla compass and the five daily prayer times" width="100%">
+
 # DigiQuran
-DigiQuran is a user-friendly Islamic app that offers a range of features to enhance your spiritual journey. Read Quran allows easy navigation and recitation options, while Shalah Time provides accurate prayer times. Daily Quotes offer insightful teachings, Qiblah Direction points to the Kaaba, and Daily Dua provides blessings and guidance. The app also includes an Islamic Video Player for educational and motivational videos. Experience spirituality and technology in perfect harmony with DigiQuran, your ultimate companion on the path to enlightenment.
 
-## Features
-- Read Quran
-- Shalah Time
-- Daily Quotes
-- Qiblah Direction
-- Daily Dua
-- Islamic Video Player
+Subuh, Dzuhur, Ashar, Maghrib, Isya. DigiQuran finds your city by GPS, shows today's five times with a countdown to the next one, and points you to the Qibla.
 
-## Screenshots
-<img src='screenshot/banner.jpg'>
+<img src="screenshot/banner.jpg" alt="DigiQuran screens" width="100%">
 
+**Works now**
+- Prayer times for Indonesian cities, from `api.myquran.com`
+- The Hijri date
+- The Qibla compass
+- Islamic study videos from a YouTube playlist, played in the app
+
+**Built, waiting for a new data source**
+- The Quran reader, Asmaul Husna, daily duas and daily reminders. They read from `apimuslimify.vercel.app`, which is offline, so those pages show an error for now
+
+**Planned**
+- Hadith and two of the four bottom tabs, marked "Coming Soon"
+
+Run it with `flutter pub get` and `flutter run`, on a real phone if you want the compass to move. For the videos, put your own YouTube Data API key in `apiKey` in `lib/common/static.dart`.
+
+The compass is `flutter_qiblah`, the date is `hijri`, the location is `geolocator` and the videos are `youtube_player_flutter`.
